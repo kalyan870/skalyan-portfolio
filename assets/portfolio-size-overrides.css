@@ -16,6 +16,70 @@
   gap: 24px;
 }
 
+@media (min-width: 768px) {
+  /* Match the reference section start, card position, and section height. */
+  .reference-site #projects {
+    padding-top: 136px;
+    padding-bottom: 76px;
+  }
+
+  .reference-site #skills {
+    padding-top: 128px;
+    padding-bottom: 96px;
+  }
+
+  .reference-site #contact {
+    min-height: 536px;
+  }
+
+  /* Keep the portfolio's eight documented projects in the same four-row grid. */
+  .reference-site .project-grid > .project-card[hidden] {
+    display: none !important;
+  }
+
+  /* Match the reference skill-card row heights while retaining every skill and meter. */
+  .reference-site .skills-grid {
+    grid-template-rows: 586px 460px 334px;
+    align-items: stretch;
+  }
+
+  .reference-site .skill-card {
+    min-height: 0;
+  }
+
+  .reference-site .skill-card > p {
+    margin: 4px 0 6px;
+    font-size: 10px;
+    line-height: 13px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+
+  .reference-site .skill-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .reference-site .skill-item {
+    padding: 0;
+  }
+
+  .reference-site .skills-grid > .skill-card:nth-child(n+4):nth-child(-n+6) .skill-list {
+    gap: 2px;
+  }
+
+  .reference-site .skills-grid > .skill-card:nth-child(n+7) .skill-list {
+    gap: 2px;
+  }
+
+  .reference-site .skills-grid > .skill-card:nth-child(n+7) .skill-track {
+    display: none;
+  }
+}
+
 @media (max-width: 767px) {
   .reference-site .page-section.content-section {
     padding-inline: 20px;
@@ -24,5 +88,10 @@
   .reference-site .project-grid,
   .reference-site .skills-grid {
     grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+
+  .reference-site .skills-grid .skill-list {
+    display: block;
   }
 }

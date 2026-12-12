@@ -23,6 +23,42 @@
     <link rel="stylesheet" href="assets/portfolio-size-overrides.css">
   </head>
   <body class="antialiased overflow-x-hidden min-h-screen">
-    <div id="root"></div>
+    <div id="root"></div>
+    <script>
+      (() => {
+        const featuredProjects = new Set([
+          "AURA AI Receptionist",
+          "NEXUS AI Customer Support",
+          "Enterprise RAG System",
+          "InterviewIQ AI",
+          "Multimodal Voice Assistant",
+          "Local SLM Ollama Lab",
+          "Face Recognition with PCA and ANN",
+          "django-fetch-guard",
+        ]);
+        const applyProjectSelection = () => {
+          const grid = document.querySelector("#projects .project-grid");
+          if (!grid) return false;
+          [...grid.children].forEach((card) => {
+            const title = card.querySelector("h3")?.textContent?.trim();
+            card.hidden = !featuredProjects.has(title);
+          });
+          return true;
+        };
+        if (!applyProjectSelection()) {
+          const mountObserver = new MutationObserver(() => {
+            if (applyProjectSelection()) {
+              mountObserver.disconnect();
+              const grid = document.querySelector("#projects .project-grid");
+              if (grid) new MutationObserver(applyProjectSelection).observe(grid, { childList: true });
+            }
+          });
+          mountObserver.observe(document.body, { childList: true, subtree: true });
+        } else {
+          const grid = document.querySelector("#projects .project-grid");
+          if (grid) new MutationObserver(applyProjectSelection).observe(grid, { childList: true });
+        }
+      })();
+    </script>
   </body>
 </html>
