@@ -21,7 +21,7 @@ jobs:
         run: node scripts/update-github-repos.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - uses: peter-evans/create-pull-request@v7
+      - uses: peter-evans/create-pull-request@v8
         with:
           commit-message: "chore: refresh GitHub repository data"
           title: "chore: refresh GitHub repository data"
