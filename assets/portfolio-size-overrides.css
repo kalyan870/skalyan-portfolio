@@ -1,0 +1,28 @@
+/* Match the reference portfolio's centered desktop content and column widths. */
+.reference-site .page-section.content-section {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  padding-inline: max(24px, calc((100% - 1152px) / 2));
+}
+
+.reference-site .project-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.reference-site .skills-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 767px) {
+  .reference-site .page-section.content-section {
+    padding-inline: 20px;
+  }
+
+  .reference-site .project-grid,
+  .reference-site .skills-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
