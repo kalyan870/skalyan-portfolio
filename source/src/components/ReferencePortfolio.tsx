@@ -22,7 +22,6 @@ const navItems = [
   { label: 'Projects', id: 'projects' },
   { label: 'Skills', id: 'skills' },
   { label: 'Contact', id: 'contact' },
-  { label: 'Docs', id: 'projects' },
 ];
 
 const projectOrder = ['aura-ai-receptionist', 'nexus-ai-customer-super-chatbot', 'enterprise-rag-system', 'interviewiq-ai', 'growthcortex', 'face-emotion', 'realtime-multimodal-app', 'local-slm-ollama-lab', 'facerecognition-pca-ann', 'ai-automation-agent', 'ai-resume-job-matcher', 'jobhunt', 'django-fetch-guard'];
@@ -68,6 +67,7 @@ export const ReferencePortfolio: React.FC = () => {
           </button>
           <nav className={`main-nav${menuOpen ? ' is-open' : ''}`} aria-label="Main navigation">
             {navItems.map((item) => <a key={item.id} href={`#${item.id}`} onClick={closeMenu} className={active === item.id ? 'active' : ''}>{item.label}</a>)}
+            <a href={publicAsset('/docs/site/index.html')} onClick={closeMenu}>Docs</a>
             <a href={publicAsset('/Saragadam_Kalyan_AI_Engineer_Resume.pdf')} target="_blank" rel="noreferrer" onClick={closeMenu}>Résumé</a>
             <button className="theme-toggle" type="button" onClick={toggleTheme} aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'} title={dark ? 'Light theme' : 'Dark theme'}>
               {dark ? <Sun size={17} /> : <Moon size={17} />}
@@ -88,7 +88,7 @@ export const ReferencePortfolio: React.FC = () => {
             </div>
             <div className="hero-actions">
               <a className="button-primary" href="#projects"><BriefcaseBusiness size={16} />View Projects</a>
-              <a className="button-primary" href="#projects"><BookOpen size={16} />Project Docs</a>
+              <a className="button-primary" href={publicAsset('/docs/site/index.html')}><BookOpen size={16} />Project Docs</a>
               <a className="button-primary" href="https://github.com/kalyan870" target="_blank" rel="noreferrer"><Github size={16} />GitHub</a>
               <a className="button-primary" href="https://www.linkedin.com/in/kalyan870/" target="_blank" rel="noreferrer"><Linkedin size={16} />LinkedIn</a>
               <a className="button-primary" href={publicAsset('/Saragadam_Kalyan_AI_Engineer_Resume.pdf')} target="_blank" rel="noreferrer"><BookOpen size={16} />Résumé</a>
@@ -190,7 +190,7 @@ export const ReferencePortfolio: React.FC = () => {
 
       <footer className="site-footer surface-card">
         <p>© {new Date().getFullYear()} Saragadam Kalyan · Built with React and TypeScript</p>
-        <div><a href={publicAsset('/Saragadam_Kalyan_AI_Engineer_Resume.pdf')} target="_blank" rel="noreferrer">Résumé</a><a href="#projects">Project Docs</a><a href="#home">Back to top</a></div>
+        <div><a href={publicAsset('/Saragadam_Kalyan_AI_Engineer_Resume.pdf')} target="_blank" rel="noreferrer">Résumé</a><a href={publicAsset('/docs/site/index.html')}>Project Docs</a><a href="#home">Back to top</a></div>
       </footer>
     </div>
   );

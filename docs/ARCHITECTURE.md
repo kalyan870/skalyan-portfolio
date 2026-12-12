@@ -18,19 +18,19 @@ Portfolio pages and documents are delivered as static files. Any behavior that d
 
 ## Important paths
 
-| Path | Role |
-| --- | --- |
-| `index.html` | Page entry point and static site wiring |
-| `assets/index-*.js` | Compiled portfolio application |
-| `assets/index-*.css` | Compiled application styling |
-| `assets/portfolio-size-overrides.css` | Layout sizing and responsive overrides |
-| `assets/reference-effects.js` | Ambient background, scroll progress, card motion, and skill-bar effects |
-| `source/src/` | Editable React components, section content, and application styles |
-| `source/package.json` | Vite development and production build commands |
-| `source/public/` | Application media, project PDFs, and the current résumé |
-| `project-docs/` | Technical documentation PDFs for featured projects |
-| `Saragadam_Kalyan_AI_Engineer_Resume.pdf` | Current downloadable résumé |
-| `projects/`, `videos/`, `certificates/` | Portfolio project media and credentials |
+| Path                                      | Role                                                                    |
+| ----------------------------------------- | ----------------------------------------------------------------------- |
+| `index.html`                              | Page entry point and static site wiring                                 |
+| `assets/index-*.js`                       | Compiled portfolio application                                          |
+| `assets/index-*.css`                      | Compiled application styling                                            |
+| `assets/portfolio-size-overrides.css`     | Layout sizing and responsive overrides                                  |
+| `assets/reference-effects.js`             | Ambient background, scroll progress, card motion, and skill-bar effects |
+| `source/src/`                             | Editable React components, section content, and application styles      |
+| `source/package.json`                     | Vite development and production build commands                          |
+| `source/public/`                          | Application media, project PDFs, and the current résumé                 |
+| `project-docs/`                           | Technical documentation PDFs for featured projects                      |
+| `Saragadam_Kalyan_AI_Engineer_Resume.pdf` | Current downloadable résumé                                             |
+| `projects/`, `videos/`, `certificates/`   | Portfolio project media and credentials                                 |
 
 ## Hosting
 

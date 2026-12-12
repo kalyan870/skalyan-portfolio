@@ -1,0 +1,30 @@
+name: Refresh GitHub repository data
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Refresh public repository metadata
+        run: node scripts/update-github-repos.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore: refresh GitHub repository data"
+          title: "chore: refresh GitHub repository data"
+          body: "Automated weekly refresh of public repository metadata. Review the changes before merging."
+          branch: automation/update-github-repos
+          delete-branch: true

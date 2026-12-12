@@ -28,7 +28,10 @@ jobs:
           cache: npm
           cache-dependency-path: source/package-lock.json
       - run: npm ci
+      - run: npm test
+      - name: Lint repository scripts and tests
+        working-directory: .
+        run: source/node_modules/.bin/eslint --config source/eslint.config.mjs scripts/*.mjs tests/*.test.mjs
+      - run: npm run format:check
+      - run: npm run audit
       - run: npm run build
-      - name: Audit portfolio assets and documentation
-        working-directory: source
-        run: node ../scripts/audit-portfolio.mjs

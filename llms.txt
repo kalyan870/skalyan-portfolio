@@ -1,0 +1,17 @@
+# Saragadam Kalyan — portfolio
+
+> AI and full-stack developer portfolio; B.Tech CSE student at Vignan's Institute of Information Technology, expected 2028.
+
+- Website: https://skalyan-portfolio.vercel.app/
+- GitHub: https://github.com/kalyan870
+- LinkedIn: https://www.linkedin.com/in/kalyan870/
+- Résumé: https://skalyan-portfolio.vercel.app/Saragadam_Kalyan_AI_Engineer_Resume.pdf
+- Contact: mailto:saragadamkalyan068@gmail.com
+
+## Portfolio content
+
+- Selected projects and project documentation: https://github.com/kalyan870/skalyan-portfolio/tree/main/project-docs
+- Project summaries and implementation context: https://github.com/kalyan870/skalyan-portfolio/blob/main/docs/PROJECTS.md
+- Technical skills: AI/LLM, LLM operations, frontend, backend, databases, developer tools, and computer vision; see the portfolio Skills section for project-evidenced details.
+
+Descriptions distinguish documented prototypes and learning projects from production deployments. Refer to each linked source repository for implementation and setup requirements.

@@ -7,7 +7,10 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "audit": "node ../scripts/audit-portfolio.mjs"
+    "audit": "node ../scripts/audit-portfolio.mjs",
+    "test": "node --test ../tests/*.test.mjs",
+    "format": "prettier --write \"../README.md\" \"../docs/**/*.md\" \"../CONTRIBUTING.md\" \"../SECURITY.md\" \"README.md\" \"index.html\" \"../index.html\" \"../.github/**/*.yml\" \"../*.json\" \"package.json\" \"package-lock.json\" \"eslint.config.mjs\" \"../public/**/*.webmanifest\" \"../resume.html\" \"../docs/site/**/*.html\" \"../scripts/**/*.mjs\" \"../tests/**/*.mjs\"",
+    "format:check": "prettier --check \"../README.md\" \"../docs/**/*.md\" \"../CONTRIBUTING.md\" \"../SECURITY.md\" \"README.md\" \"index.html\" \"../index.html\" \"../.github/**/*.yml\" \"../*.json\" \"package.json\" \"package-lock.json\" \"eslint.config.mjs\" \"../public/**/*.webmanifest\" \"../resume.html\" \"../docs/site/**/*.html\" \"../scripts/**/*.mjs\" \"../tests/**/*.mjs\""
   },
   "dependencies": {
     "@react-three/drei": "^9.114.6",
@@ -22,13 +25,17 @@
     "three": "^0.169.0"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@types/canvas-confetti": "^1.9.0",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "@types/three": "^0.169.0",
     "@vitejs/plugin-react": "^4.3.3",
     "autoprefixer": "^10.4.20",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
     "postcss": "^8.4.47",
+    "prettier": "^3.10.2",
     "tailwindcss": "^3.4.14",
     "typescript": "^5.6.3",
     "vite": "^5.4.10"

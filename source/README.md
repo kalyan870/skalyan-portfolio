@@ -9,13 +9,17 @@ This directory contains the editable React + TypeScript application used to gene
 
 ## Commands
 
-| Command | Purpose |
-| --- | --- |
-| `npm ci` | Install the exact locked dependencies |
-| `npm run dev` | Start the Vite development server |
-| `npm run build` | Type-check and build the application |
-| `npm run preview` | Preview the built app locally |
-| `npm run audit` | Check required repository files and local documentation links |
+| Command                | Purpose                                                       |
+| ---------------------- | ------------------------------------------------------------- |
+| `npm ci`               | Install the exact locked dependencies                         |
+| `npm run dev`          | Start the Vite development server                             |
+| `npm run build`        | Type-check and build the application                          |
+| `npm run preview`      | Preview the built app locally                                 |
+| `npm run audit`        | Check required repository files and local documentation links |
+| `npm test`             | Run project-data and repository regression tests              |
+| `npm run format:check` | Check docs and repository configuration formatting            |
+
+From the repository root, lint maintenance scripts and regression tests with `source/node_modules/.bin/eslint --config source/eslint.config.mjs scripts/*.mjs tests/*.test.mjs`.
 
 ## Run locally
 

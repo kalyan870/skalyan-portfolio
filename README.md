@@ -3,6 +3,10 @@
 Personal portfolio for my B.Tech Computer Science journey, selected projects, technical skills, and résumé.
 
 [![Build and repository audit](https://github.com/kalyan870/skalyan-portfolio/actions/workflows/build-portfolio.yml/badge.svg)](https://github.com/kalyan870/skalyan-portfolio/actions/workflows/build-portfolio.yml)
+[![CodeQL](https://github.com/kalyan870/skalyan-portfolio/actions/workflows/codeql.yml/badge.svg)](https://github.com/kalyan870/skalyan-portfolio/actions/workflows/codeql.yml)
+[![Secret scan](https://github.com/kalyan870/skalyan-portfolio/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/kalyan870/skalyan-portfolio/actions/workflows/secret-scan.yml)
+
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=111827) ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript) ![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-8B5CF6)
 
 <p align="center">
   <img src="screenshots/home-desktop.png" alt="Portfolio homepage in light theme" width="49%" />
@@ -39,9 +43,13 @@ This repository contains the editable React + TypeScript application under [`sou
 
 These captures come from the published static bundle. The mobile page was checked at a 390 px viewport width.
 
-| Light theme | Dark theme | Project section | Mobile |
-| --- | --- | --- | --- |
+| Light theme                          | Dark theme                        | Project section                          | Mobile                              |
+| ------------------------------------ | --------------------------------- | ---------------------------------------- | ----------------------------------- |
 | [Open](screenshots/home-desktop.png) | [Open](screenshots/home-dark.png) | [Open](screenshots/projects-desktop.png) | [Open](screenshots/home-mobile.png) |
+
+| Project documentation                                      | Résumé viewer                                   |
+| ---------------------------------------------------------- | ----------------------------------------------- |
+| ![Project documentation index](screenshots/docs-index.png) | ![Résumé viewer](screenshots/resume-viewer.png) |
 
 ## Portfolio highlights
 
@@ -54,33 +62,33 @@ These captures come from the published static bundle. The mobile page was checke
 
 The portfolio currently presents 13 project cards. This repository includes technical PDFs and expanded write-ups for the eight projects listed below.
 
-| Project | Focus | Documentation | Source |
-| --- | --- | --- | --- |
-| AURA AI Receptionist | Visitor check-in, appointments, and staff operations | [PDF](project-docs/aura-ai-receptionist.pdf) | [Repository](https://github.com/kalyan870/aura-ai-receptionist) |
-| NEXUS AI Customer Support | Multi-persona support with ticket escalation | [PDF](project-docs/nexus-ai-customer-support.pdf) | [Repository](https://github.com/kalyan870/nexus-ai-customer-super-chatbot) |
-| Enterprise RAG System | Retrieval-augmented document question answering | [PDF](project-docs/enterprise-rag-system.pdf) | [Repository](https://github.com/kalyan870/rag-system) |
-| InterviewIQ AI | AI-assisted interview preparation | [PDF](project-docs/interviewiq-ai.pdf) | [Repository](https://github.com/kalyan870/interviewiq-ai) |
-| Multimodal Voice Assistant | Text and audio assistant with optional speech and LLM providers | [PDF](project-docs/multimodal-voice-assistant.pdf) | [Repository](https://github.com/kalyan870/realtime-multimodal-app) |
-| Local SLM Ollama Lab | Local language model experimentation | [PDF](project-docs/local-slm-ollama-lab.pdf) | [Repository](https://github.com/kalyan870/local-slm-ollama-lab) |
-| Face Recognition with PCA and ANN | Eigenfaces and neural-network classification | [PDF](project-docs/pca-ann-face-recognition.pdf) | [Repository](https://github.com/kalyan870/FaceRecognition-PCA-ANN) |
-| django-fetch-guard | Safer Django ORM fetch contracts | [PDF](project-docs/django-fetch-guard.pdf) | [Repository](https://github.com/kalyan870/django-fetch-guard) |
+| Project                           | Focus                                                           | Documentation                                      | Source                                                                     |
+| --------------------------------- | --------------------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------------------------------- |
+| AURA AI Receptionist              | Visitor check-in, appointments, and staff operations            | [PDF](project-docs/aura-ai-receptionist.pdf)       | [Repository](https://github.com/kalyan870/aura-ai-receptionist)            |
+| NEXUS AI Customer Support         | Multi-persona support with ticket escalation                    | [PDF](project-docs/nexus-ai-customer-support.pdf)  | [Repository](https://github.com/kalyan870/nexus-ai-customer-super-chatbot) |
+| Enterprise RAG System             | Retrieval-augmented document question answering                 | [PDF](project-docs/enterprise-rag-system.pdf)      | [Repository](https://github.com/kalyan870/rag-system)                      |
+| InterviewIQ AI                    | AI-assisted interview preparation                               | [PDF](project-docs/interviewiq-ai.pdf)             | [Repository](https://github.com/kalyan870/interviewiq-ai)                  |
+| Multimodal Voice Assistant        | Text and audio assistant with optional speech and LLM providers | [PDF](project-docs/multimodal-voice-assistant.pdf) | [Repository](https://github.com/kalyan870/realtime-multimodal-app)         |
+| Local SLM Ollama Lab              | Local language model experimentation                            | [PDF](project-docs/local-slm-ollama-lab.pdf)       | [Repository](https://github.com/kalyan870/local-slm-ollama-lab)            |
+| Face Recognition with PCA and ANN | Eigenfaces and neural-network classification                    | [PDF](project-docs/pca-ann-face-recognition.pdf)   | [Repository](https://github.com/kalyan870/FaceRecognition-PCA-ANN)         |
+| django-fetch-guard                | Safer Django ORM fetch contracts                                | [PDF](project-docs/django-fetch-guard.pdf)         | [Repository](https://github.com/kalyan870/django-fetch-guard)              |
 
 See [project notes](docs/PROJECTS.md) for each project's purpose, implementation, real-world relevance, and scope. [Portfolio architecture and deployment notes](docs/ARCHITECTURE.md) describe this repository and its hosting setup.
 
 ## Technology
 
-| Layer | Tools |
-| --- | --- |
-| Application | React 18 · TypeScript · Vite 5 |
-| UI and styling | Tailwind CSS 3 · CSS · Lucide |
-| Motion and 3D | GSAP · Framer Motion · Lenis · Three.js · React Three Fiber |
-| Project areas | Python · FastAPI · Django · LLMs · RAG · Ollama · Computer Vision |
+| Layer          | Tools                                                             |
+| -------------- | ----------------------------------------------------------------- |
+| Application    | React 18 · TypeScript · Vite 5                                    |
+| UI and styling | Tailwind CSS 3 · CSS · Lucide                                     |
+| Motion and 3D  | GSAP · Framer Motion · Lenis · Three.js · React Three Fiber       |
+| Project areas  | Python · FastAPI · Django · LLMs · RAG · Ollama · Computer Vision |
 
 Technologies vary by project; see each repository and its documentation for the specific implementation.
 
-## Automated checks
+## Automated checks and maintenance
 
-GitHub Actions installs locked dependencies, builds the Vite application, and audits required project documents, résumé, screenshots, source entry points, root asset references, and the eight featured project PDF links.
+GitHub Actions runs project-data regression tests, ESLint on the repository scripts, Prettier checks on repository docs and configuration, a required-file/link audit, and a production Vite build. Separate CodeQL and Gitleaks workflows scan code and history for security issues and exposed secrets. Dependabot proposes dependency and GitHub Actions updates. A weekly workflow refreshes public GitHub repository metadata by opening a reviewable pull request; it does not auto-merge changes.
 
 ## Run the portfolio bundle locally
 
@@ -120,6 +128,10 @@ Saragadam_Kalyan_AI_Engineer_Resume.pdf
 - [License](LICENSE)
 - [Crawler guidance](public/llms.txt) · [Sitemap](public/sitemap.xml)
 - [Dependency update policy](.github/dependabot.yml)
+- [Project documentation index](docs/site/index.html)
+- [In-browser résumé](resume.html)
+- [Social preview image](public/og-image.png)
+- [Weekly repository refresh workflow](.github/workflows/update-repositories.yml)
 
 ## Live deployments
 
@@ -127,6 +139,8 @@ Saragadam_Kalyan_AI_Engineer_Resume.pdf
 - [Cloudflare Pages](https://master.skalyan-portfolio.pages.dev/)
 - [GitHub Pages](https://kalyan870.github.io/skalyan-portfolio/)
 - [Firebase Hosting](https://skalyan-portfolio.web.app/)
+
+View the [résumé in your browser](https://skalyan-portfolio.vercel.app/resume.html) or [download the PDF](https://skalyan-portfolio.vercel.app/Saragadam_Kalyan_AI_Engineer_Resume.pdf).
 
 The four deployment URLs were opened and their page content rendered successfully during this update.
 

@@ -2,7 +2,13 @@
   "hosting": {
     "site": "skalyan-portfolio",
     "public": ".",
-    "ignore": ["firebase.json", ".firebaserc", "**/.*", "**/node_modules/**", "work/**"],
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      "**/.*",
+      "**/node_modules/**",
+      "work/**"
+    ],
     "cleanUrls": true
   }
 }
