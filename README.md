@@ -36,6 +36,8 @@ This repository contains the static production build of my portfolio, project do
 | Face Recognition with PCA and ANN | Eigenfaces and neural-network classification | [PDF](project-docs/pca-ann-face-recognition.pdf) | [Repository](https://github.com/kalyan870/FaceRecognition-PCA-ANN) |
 | django-fetch-guard | Safer Django ORM fetch contracts | [PDF](project-docs/django-fetch-guard.pdf) | [Repository](https://github.com/kalyan870/django-fetch-guard) |
 
+See [project notes](docs/PROJECTS.md) for each project's purpose, implementation, real-world relevance, and scope. [Portfolio architecture and deployment notes](docs/ARCHITECTURE.md) describe this repository and its hosting setup.
+
 ## Technology
 
 **Portfolio:** React · TypeScript · Vite · CSS  
@@ -59,12 +61,20 @@ Then open [http://localhost:8000](http://localhost:8000).
 assets/          Compiled styles, scripts, and portfolio media
 certificates/    Certificate and credential graphics
 project-docs/    Technical PDFs for the featured projects
+docs/            Project summaries and portfolio architecture
+SECURITY.md      Private reporting instructions
 projects/        Project images and demo media
 videos/          Portfolio video and poster assets
 index.html       Static portfolio entry point
 Saragadam_Kalyan_AI_Engineer_Resume.pdf
                  Downloadable résumé
 ```
+
+## Documentation
+
+- [Featured project notes](docs/PROJECTS.md)
+- [Portfolio architecture and deployment](docs/ARCHITECTURE.md)
+- [Security policy](SECURITY.md)
 
 ## Live deployments
 
