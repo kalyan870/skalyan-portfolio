@@ -119,7 +119,6 @@ Saragadam_Kalyan_AI_Engineer_Resume.pdf
 - [Contribution guide](CONTRIBUTING.md)
 - [License](LICENSE)
 - [Crawler guidance](public/llms.txt) · [Sitemap](public/sitemap.xml)
-- [Contribution guide](CONTRIBUTING.md)
 - [Dependency update policy](.github/dependabot.yml)
 
 ## Live deployments
