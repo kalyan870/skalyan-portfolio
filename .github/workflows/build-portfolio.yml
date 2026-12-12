@@ -30,5 +30,5 @@ jobs:
       - run: npm ci
       - run: npm run build
       - name: Audit portfolio assets and documentation
-        working-directory: .
-        run: npm run audit
+        working-directory: source
+        run: node ../scripts/audit-portfolio.mjs
