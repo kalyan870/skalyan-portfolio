@@ -4,3 +4,6 @@
 # Local Netlify folder
 .netlify
 .firebase
+source/node_modules/
+source/dist/
+source/tsconfig.tsbuildinfo

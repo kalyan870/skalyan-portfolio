@@ -13,7 +13,7 @@ Personal portfolio for my B.Tech Computer Science journey, selected projects, te
 
 I’m a B.Tech CSE student at Vignan’s Institute of Information Technology (2028), building practical AI and full-stack applications. My work explores LLM and RAG applications, agent workflows, local language models, computer vision, and web development.
 
-This repository contains the static production build of my portfolio, project documentation PDFs, résumé, and visual assets. The application source is maintained separately; this repo is the deployable site bundle.
+This repository contains the editable React + TypeScript application under [`source/`](source/README.md) and the static production bundle in the repository root, alongside project documentation PDFs, résumé, and visual assets.
 
 ## What’s on the site
 
@@ -40,20 +40,30 @@ See [project notes](docs/PROJECTS.md) for each project's purpose, implementation
 
 ## Technology
 
-**Portfolio:** React · TypeScript · Vite · CSS  
-**Project areas:** Python · FastAPI · Django · JavaScript · LLMs · RAG · Ollama · Computer Vision
+| Layer | Tools |
+| --- | --- |
+| Application | React 18 · TypeScript · Vite 5 |
+| UI and styling | Tailwind CSS 3 · CSS · Lucide |
+| Motion and 3D | GSAP · Framer Motion · Lenis · Three.js · React Three Fiber |
+| Project areas | Python · FastAPI · Django · LLMs · RAG · Ollama · Computer Vision |
 
 Technologies vary by project; see each repository and its documentation for the specific implementation.
 
+## Build check
+
+GitHub Actions installs the locked dependencies and builds the Vite application whenever source files change or a pull request targets `main`.
+
 ## Run the portfolio bundle locally
 
-This repository is a static build and does not include the application’s source package scripts.
+The repository root is the published static bundle. To run the editable application, use the Vite project in `source/`:
 
 ```bash
-python -m http.server 8000
+cd source
+npm ci
+npm run dev
 ```
 
-Then open [http://localhost:8000](http://localhost:8000).
+To preview the static bundle in the repository root without Vite, run `python -m http.server 8000` from the root and open [http://localhost:8000](http://localhost:8000).
 
 ## Repository layout
 
@@ -64,6 +74,7 @@ project-docs/    Technical PDFs for the featured projects
 docs/            Project summaries and portfolio architecture
 SECURITY.md      Private reporting instructions
 projects/        Project images and demo media
+source/          React + TypeScript application and public assets
 videos/          Portfolio video and poster assets
 index.html       Static portfolio entry point
 Saragadam_Kalyan_AI_Engineer_Resume.pdf
@@ -72,6 +83,7 @@ Saragadam_Kalyan_AI_Engineer_Resume.pdf
 
 ## Documentation
 
+- [Application source and developer setup](source/README.md)
 - [Featured project notes](docs/PROJECTS.md)
 - [Portfolio architecture and deployment](docs/ARCHITECTURE.md)
 - [Security policy](SECURITY.md)

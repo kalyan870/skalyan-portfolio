@@ -1,0 +1,228 @@
+/* Match the reference portfolio's centered desktop content and column widths. */
+.reference-site {
+  position: relative;
+  z-index: 1;
+  background-color: transparent;
+}
+
+.reference-site .page-section.content-section {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  padding-inline: max(24px, calc((100% - 1152px) / 2));
+}
+
+.reference-glows {
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.reference-glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(48px);
+  opacity: 0.45;
+  transform: translateZ(0);
+  animation: reference-pulse-glow 4s ease-in-out infinite;
+}
+
+.reference-glow--one,
+.reference-glow--two {
+  top: -96px;
+  width: min(448px, 70vw);
+  height: min(448px, 70vw);
+}
+
+.reference-glow--one {
+  left: -96px;
+  background: rgba(124, 58, 237, 0.2);
+}
+
+.reference-glow--two {
+  right: -96px;
+  background: rgba(6, 182, 212, 0.16);
+  animation-delay: -1s;
+}
+
+.reference-glow--three,
+.reference-glow--four {
+  bottom: -96px;
+  width: min(480px, 74vw);
+  height: min(480px, 74vw);
+}
+
+.reference-glow--three {
+  left: -128px;
+  background: rgba(6, 182, 212, 0.15);
+  animation-delay: -2s;
+}
+
+.reference-glow--four {
+  right: -128px;
+  background: rgba(124, 58, 237, 0.17);
+  animation-delay: -3s;
+}
+
+.reference-scroll-progress {
+  position: fixed;
+  z-index: 1000;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #7c3aed, #06b6d4);
+  transition: width 0.1s linear;
+  pointer-events: none;
+}
+
+@keyframes reference-pulse-glow {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 0.8; }
+}
+
+.reference-site .project-card,
+.reference-site .skill-card,
+.reference-site .timeline-card,
+.reference-site .certificate-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.reference-site .project-card:hover,
+.reference-site .skill-card:hover,
+.reference-site .timeline-card:hover,
+.reference-site .certificate-card:hover {
+  transform: translateY(-4px);
+  border-color: #c4b5fd;
+  box-shadow: 0 18px 40px rgba(30, 41, 59, 0.14);
+}
+
+.reference-site .skill-fill {
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reference-site .skill-card.is-visible .skill-fill {
+  transform: scaleX(1);
+}
+
+.reference-site .availability-pill span {
+  animation: reference-status-pulse 2s ease-in-out infinite;
+}
+
+@keyframes reference-status-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.2); }
+  50% { box-shadow: 0 0 0 6px rgba(34, 197, 94, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reference-glow,
+  .reference-site .availability-pill span {
+    animation: none;
+  }
+
+  .reference-site .skill-fill {
+    transform: none;
+    transition: none;
+  }
+
+  .reference-site .project-card,
+  .reference-site .skill-card,
+  .reference-site .timeline-card,
+  .reference-site .certificate-card {
+    transition: none;
+  }
+}
+
+.reference-site .project-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.reference-site .skills-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  /* Match the reference section start, card position, and section height. */
+  .reference-site #projects {
+    padding-top: 136px;
+    padding-bottom: 76px;
+  }
+
+  .reference-site #skills {
+    padding-top: 128px;
+    padding-bottom: 96px;
+  }
+
+  .reference-site #contact {
+    min-height: 536px;
+  }
+
+  /* Keep the portfolio's eight documented projects in the same four-row grid. */
+  .reference-site .project-grid > .project-card[hidden] {
+    display: none !important;
+  }
+
+  /* Match the reference skill-card row heights while retaining every skill and meter. */
+  .reference-site .skills-grid {
+    grid-template-rows: 586px 460px 334px;
+    align-items: stretch;
+  }
+
+  .reference-site .skill-card {
+    min-height: 0;
+  }
+
+  .reference-site .skill-card > p {
+    margin: 4px 0 6px;
+    font-size: 10px;
+    line-height: 13px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+
+  .reference-site .skill-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .reference-site .skill-item {
+    padding: 0;
+  }
+
+  .reference-site .skills-grid > .skill-card:nth-child(n+4):nth-child(-n+6) .skill-list {
+    gap: 2px;
+  }
+
+  .reference-site .skills-grid > .skill-card:nth-child(n+7) .skill-list {
+    gap: 2px;
+  }
+
+  .reference-site .skills-grid > .skill-card:nth-child(n+7) .skill-track {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .reference-site .page-section.content-section {
+    padding-inline: 20px;
+  }
+
+  .reference-site .project-grid,
+  .reference-site .skills-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+
+  .reference-site .skills-grid .skill-list {
+    display: block;
+  }
+}

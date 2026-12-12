@@ -1,0 +1,6 @@
+Saragadam Kalyan is an aspiring Generative AI Engineer, Full-Stack Developer, and AI Agent Architect based in India. He builds real-world production-grade AI systems, specializing in sub-200ms latency voice RAG pipelines, autonomous multi-agent frameworks, and high-performance LLM integrations. He has authored and released over 50 open-source repositories on GitHub (@kalyan870), with hands-on expertise spanning FastAPI, Docker, Cloudflare Workers, Neon PostgreSQL, React, and Three.js. His technical writing deconstructs transformer architectures, attention mechanisms, and next-token probability distributions.
+
+Contact: kalyansaragadam2004@gmail.com
+LinkedIn: https://www.linkedin.com/in/kalyan-saragadam-49852b2b6/
+GitHub: https://github.com/kalyan870
+Substack: https://saragadamkalyan.substack.com/

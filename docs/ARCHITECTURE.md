@@ -2,7 +2,7 @@
 
 ## Delivery model
 
-This repository is the static deployment bundle for the portfolio. It contains the HTML entry point, compiled application assets, résumé, project documentation, and media. The application source project is maintained separately from this hosting bundle.
+The repository root is the static deployment bundle; `source/` contains the editable React + TypeScript application and its public assets. Keeping these paths separate lets the existing static hosting setup continue serving the production bundle while the source remains available for development.
 
 ```mermaid
 flowchart LR
@@ -14,7 +14,7 @@ flowchart LR
   App --> Docs[Project PDFs and résumé]
 ```
 
-There is no server-side application in this repository. Portfolio pages and documents are delivered as static files. Any behavior that depends on a project backend is described in that project's source repository or technical PDF.
+Portfolio pages and documents are delivered as static files. Any behavior that depends on a project backend is described in that project's source repository or technical PDF.
 
 ## Important paths
 
@@ -25,6 +25,9 @@ There is no server-side application in this repository. Portfolio pages and docu
 | `assets/index-*.css` | Compiled application styling |
 | `assets/portfolio-size-overrides.css` | Layout sizing and responsive overrides |
 | `assets/reference-effects.js` | Ambient background, scroll progress, card motion, and skill-bar effects |
+| `source/src/` | Editable React components, section content, and application styles |
+| `source/package.json` | Vite development and production build commands |
+| `source/public/` | Application media, project PDFs, and the current résumé |
 | `project-docs/` | Technical documentation PDFs for featured projects |
 | `Saragadam_Kalyan_AI_Engineer_Resume.pdf` | Current downloadable résumé |
 | `projects/`, `videos/`, `certificates/` | Portfolio project media and credentials |
