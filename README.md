@@ -3,6 +3,16 @@
 Personal portfolio for my B.Tech Computer Science journey, selected projects, technical skills, and résumé.
 
 <p align="center">
+  <img src="screenshots/home-desktop.png" alt="Portfolio homepage in light theme" width="49%" />
+  <img src="screenshots/home-dark.png" alt="Portfolio homepage in dark theme" width="49%" />
+</p>
+
+<p align="center">
+  <img src="screenshots/projects-desktop.png" alt="Featured project cards on desktop" width="68%" />
+  <img src="screenshots/home-mobile.png" alt="Portfolio homepage on mobile" width="26%" />
+</p>
+
+<p align="center">
   <a href="https://skalyan-portfolio.vercel.app/"><strong>Open Portfolio</strong></a> ·
   <a href="https://skalyan-portfolio.vercel.app/Saragadam_Kalyan_AI_Engineer_Resume.pdf">Download Résumé</a> ·
   <a href="https://github.com/kalyan870">GitHub Profile</a> ·
@@ -22,6 +32,14 @@ This repository contains the editable React + TypeScript application under [`sou
 - **Skills** — grouped technical skills represented in my projects.
 - **Résumé and certificates** — downloadable résumé and selected credentials.
 - **Responsive interface** — mobile-friendly layouts, theme controls, subtle motion, and reduced-motion support.
+
+## Screenshots
+
+These captures come from the published static bundle. The mobile page was checked at a 390 px viewport width.
+
+| Light theme | Dark theme | Project section | Mobile |
+| --- | --- | --- | --- |
+| [Open](screenshots/home-desktop.png) | [Open](screenshots/home-dark.png) | [Open](screenshots/projects-desktop.png) | [Open](screenshots/home-mobile.png) |
 
 ## Featured projects
 
@@ -49,9 +67,9 @@ See [project notes](docs/PROJECTS.md) for each project's purpose, implementation
 
 Technologies vary by project; see each repository and its documentation for the specific implementation.
 
-## Build check
+## Automated checks
 
-GitHub Actions installs the locked dependencies and builds the Vite application whenever source files change or a pull request targets `main`.
+GitHub Actions installs locked dependencies, builds the Vite application, and audits required project documents, résumé, screenshots, source entry points, root asset references, and the eight featured project PDF links.
 
 ## Run the portfolio bundle locally
 

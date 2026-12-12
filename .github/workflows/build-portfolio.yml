@@ -4,13 +4,11 @@ on:
   push:
     branches: [main]
     paths:
-      - "source/**"
-      - ".github/workflows/build-portfolio.yml"
+      - "**"
   pull_request:
     branches: [main]
     paths:
-      - "source/**"
-      - ".github/workflows/build-portfolio.yml"
+      - "**"
   workflow_dispatch:
 
 permissions:
@@ -31,3 +29,6 @@ jobs:
           cache-dependency-path: source/package-lock.json
       - run: npm ci
       - run: npm run build
+      - name: Audit portfolio assets and documentation
+        working-directory: .
+        run: node scripts/audit-portfolio.mjs
