@@ -1,6 +1,6 @@
 # Featured Projects
 
-This portfolio highlights eight projects. The linked technical PDFs provide implementation detail; the notes below summarize the problem each project explores, its documented approach, and relevant constraints. Project links point to their source repositories.
+The live portfolio currently presents 13 project cards. This repository provides technical PDFs and detailed notes for eight selected projects; the summaries below cover each project's problem, documented approach, real-world relevance, and constraints. Project links point to their source repositories.
 
 ## AURA AI Receptionist
 

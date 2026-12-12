@@ -7,6 +7,16 @@ This directory contains the editable React + TypeScript application used to gene
 - Node.js 20 or newer
 - npm
 
+## Commands
+
+| Command | Purpose |
+| --- | --- |
+| `npm ci` | Install the exact locked dependencies |
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Type-check and build the application |
+| `npm run preview` | Preview the built app locally |
+| `npm run audit` | Check required repository files and local documentation links |
+
 ## Run locally
 
 ```bash
@@ -34,3 +44,10 @@ The build runs TypeScript project checks and creates a static site in `dist/`. F
 - `public/Saragadam_Kalyan_AI_Engineer_Resume.pdf` — current downloadable résumé
 
 The repository root remains the already-published static bundle; `source/dist/` is generated locally and is not committed.
+
+## Repository conventions
+
+- Keep portfolio claims and skill listings grounded in project code, project PDFs, or verified profile details.
+- Do not add API keys, `.env` files, personal data, local provider state, or generated dependency/build folders.
+- Update the root static bundle only when intentionally preparing a hosting release; source builds are separate from the live bundle.
+- See the repository's [contribution guide](../CONTRIBUTING.md) and [security policy](../SECURITY.md).

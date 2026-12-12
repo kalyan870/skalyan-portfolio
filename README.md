@@ -2,6 +2,8 @@
 
 Personal portfolio for my B.Tech Computer Science journey, selected projects, technical skills, and résumé.
 
+[![Build and repository audit](https://github.com/kalyan870/skalyan-portfolio/actions/workflows/build-portfolio.yml/badge.svg)](https://github.com/kalyan870/skalyan-portfolio/actions/workflows/build-portfolio.yml)
+
 <p align="center">
   <img src="screenshots/home-desktop.png" alt="Portfolio homepage in light theme" width="49%" />
   <img src="screenshots/home-dark.png" alt="Portfolio homepage in dark theme" width="49%" />
@@ -41,7 +43,16 @@ These captures come from the published static bundle. The mobile page was checke
 | --- | --- | --- | --- |
 | [Open](screenshots/home-desktop.png) | [Open](screenshots/home-dark.png) | [Open](screenshots/projects-desktop.png) | [Open](screenshots/home-mobile.png) |
 
+## Portfolio highlights
+
+- **13 project cards** on the site; this repo includes detailed documentation and PDFs for eight selected projects.
+- **Eight project technical PDFs** with implementation notes and source-repository links.
+- **Eight skills groups** covering AI/LLM, LLM Ops, languages, frontend, backend, databases, DevOps, and vision/ML.
+- **Four live static deployments** serving the portfolio and résumé.
+
 ## Featured projects
+
+The portfolio currently presents 13 project cards. This repository includes technical PDFs and expanded write-ups for the eight projects listed below.
 
 | Project | Focus | Documentation | Source |
 | --- | --- | --- | --- |
@@ -105,6 +116,11 @@ Saragadam_Kalyan_AI_Engineer_Resume.pdf
 - [Featured project notes](docs/PROJECTS.md)
 - [Portfolio architecture and deployment](docs/ARCHITECTURE.md)
 - [Security policy](SECURITY.md)
+- [Contribution guide](CONTRIBUTING.md)
+- [License](LICENSE)
+- [Crawler guidance](public/llms.txt) · [Sitemap](public/sitemap.xml)
+- [Contribution guide](CONTRIBUTING.md)
+- [Dependency update policy](.github/dependabot.yml)
 
 ## Live deployments
 
@@ -113,8 +129,14 @@ Saragadam_Kalyan_AI_Engineer_Resume.pdf
 - [GitHub Pages](https://kalyan870.github.io/skalyan-portfolio/)
 - [Firebase Hosting](https://skalyan-portfolio.web.app/)
 
+The four deployment URLs were opened and their page content rendered successfully during this update.
+
 ## Connect
 
 - **Email:** [saragadamkalyan068@gmail.com](mailto:saragadamkalyan068@gmail.com)
 - **LinkedIn:** [linkedin.com/in/kalyan870](https://www.linkedin.com/in/kalyan870/)
 - **GitHub:** [github.com/kalyan870](https://github.com/kalyan870)
+
+## License
+
+The portfolio source and repository documentation use the [MIT License](LICENSE). Personal and third-party assets, including photographs, certificates, résumé, and project documents, remain with their respective owners. Individual project repositories keep their own licenses.

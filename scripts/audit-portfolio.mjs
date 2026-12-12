@@ -1,10 +1,15 @@
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const required = [
   'index.html',
+  'LICENSE',
+  'CONTRIBUTING.md',
+  'public/llms.txt',
+  'public/robots.txt',
+  'public/sitemap.xml',
   'Saragadam_Kalyan_AI_Engineer_Resume.pdf',
   'docs/ARCHITECTURE.md',
   'docs/PROJECTS.md',
@@ -48,4 +53,34 @@ if (pdfCount < 8) {
   process.exit(1);
 }
 
-console.log(`Portfolio audit passed: ${required.length} required files, ${assetRefs.length} root asset references, ${pdfCount} project documentation links.`);
+const markdownFiles = [];
+const excludedDirectories = new Set(['.git', 'node_modules', 'dist', '.firebase', '.vercel', '.netlify']);
+const collectMarkdown = (directory) => {
+  for (const entry of readdirSync(directory, { withFileTypes: true })) {
+    if (entry.isDirectory() && excludedDirectories.has(entry.name)) continue;
+    const path = join(directory, entry.name);
+    if (entry.isDirectory()) collectMarkdown(path);
+    else if (entry.isFile() && entry.name.endsWith('.md')) markdownFiles.push(path);
+  }
+};
+collectMarkdown(root);
+
+const brokenMarkdownLinks = [];
+for (const markdownFile of markdownFiles) {
+  const markdown = readFileSync(markdownFile, 'utf8');
+  for (const [, destination] of markdown.matchAll(/!??\[[^\]]*\]\(([^)]+)\)/g)) {
+    const target = destination.trim().split(/\s+/, 1)[0].replace(/^<|>$/g, '');
+    if (!target || /^(?:[a-z]+:|\/\/|#)/i.test(target)) continue;
+    const localPath = decodeURIComponent(target.split(/[?#]/, 1)[0]);
+    const resolved = localPath.startsWith('/')
+      ? join(root, localPath.slice(1))
+      : resolve(dirname(markdownFile), localPath);
+    if (!existsSync(resolved)) brokenMarkdownLinks.push(`${markdownFile.slice(root.length + 1)} -> ${target}`);
+  }
+}
+if (brokenMarkdownLinks.length) {
+  console.error(`Portfolio audit failed. Broken local Markdown links:\n- ${brokenMarkdownLinks.join('\n- ')}`);
+  process.exit(1);
+}
+
+console.log(`Portfolio audit passed: ${required.length} required files, ${assetRefs.length} root asset references, ${pdfCount} project documentation links, ${markdownFiles.length} Markdown files with valid local links.`);
