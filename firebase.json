@@ -1,7 +1,7 @@
 {
   "hosting": {
     "site": "skalyan-portfolio",
-    "public": ".",
+    "public": "source/dist",
     "ignore": [
       "firebase.json",
       ".firebaserc",
