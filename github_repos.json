@@ -4538,7 +4538,13 @@
     "web_commit_signoff_required": false,
     "has_pull_requests": true,
     "pull_request_creation_policy": "all",
-    "topics": ["api", "cli", "forecasting", "python", "weather-api"],
+    "topics": [
+      "api",
+      "cli",
+      "forecasting",
+      "python",
+      "weather-api"
+    ],
     "visibility": "public",
     "forks": 0,
     "open_issues": 0,
