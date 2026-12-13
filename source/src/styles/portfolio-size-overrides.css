@@ -12,6 +12,15 @@
   padding-inline: max(24px, calc((100% - 1152px) / 2));
 }
 
+/* Keep the About and Experience columns aligned with the reference layout. */
+.reference-site #about,
+.reference-site #experience,
+.reference-site #education {
+  width: min(100%, 896px);
+  margin-inline: auto;
+  padding-inline: 0;
+}
+
 .reference-glows {
   position: fixed;
   z-index: 0;

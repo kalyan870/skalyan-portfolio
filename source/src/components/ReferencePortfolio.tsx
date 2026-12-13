@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowDown, ArrowUpRight, BookOpen, BriefcaseBusiness, Github, Linkedin, Mail, Menu, Moon, Phone, Sun, X } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, BookOpen, BriefcaseBusiness, Download, FileText, Github, Linkedin, Mail, Menu, Moon, Phone, Sun, X } from 'lucide-react';
 import { PROJECTS_DATA } from '../data/projectsData';
 import { SKILLS_DATA } from '../data/skillsData';
 import '../styles/reference-portfolio.css';
@@ -68,7 +68,7 @@ export const ReferencePortfolio: React.FC = () => {
           <nav className={`main-nav${menuOpen ? ' is-open' : ''}`} aria-label="Main navigation">
             {navItems.map((item) => <a key={item.id} href={`#${item.id}`} onClick={closeMenu} className={active === item.id ? 'active' : ''}>{item.label}</a>)}
             <a href={publicAsset('/docs/site/index.html')} onClick={closeMenu}>Docs</a>
-            <a href={publicAsset('/Saragadam_Kalyan_AI_Engineer_Resume.pdf')} target="_blank" rel="noreferrer" onClick={closeMenu}>Résumé</a>
+            <a href={publicAsset('/resume.html')} onClick={closeMenu}>Résumé</a>
             <button className="theme-toggle" type="button" onClick={toggleTheme} aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'} title={dark ? 'Light theme' : 'Dark theme'}>
               {dark ? <Sun size={17} /> : <Moon size={17} />}
             </button>
@@ -91,7 +91,8 @@ export const ReferencePortfolio: React.FC = () => {
               <a className="button-primary" href={publicAsset('/docs/site/index.html')}><BookOpen size={16} />Project Docs</a>
               <a className="button-primary" href="https://github.com/kalyan870" target="_blank" rel="noreferrer"><Github size={16} />GitHub</a>
               <a className="button-primary" href="https://www.linkedin.com/in/kalyan870/" target="_blank" rel="noreferrer"><Linkedin size={16} />LinkedIn</a>
-              <a className="button-primary" href={publicAsset('/Saragadam_Kalyan_AI_Engineer_Resume.pdf')} target="_blank" rel="noreferrer"><BookOpen size={16} />Résumé</a>
+              <a className="button-primary" href={publicAsset('/resume.html')}><BookOpen size={16} />Résumé</a>
+              <a className="button-primary pdf-action" href={publicAsset('/Saragadam_Kalyan_AI_Engineer_Resume.pdf')} target="_blank" rel="noreferrer"><Download size={16} />PDF</a>
             </div>
             <a className="scroll-cue" href="#about" aria-label="Scroll to About"><ArrowDown size={18} /></a>
           </div>
@@ -100,9 +101,10 @@ export const ReferencePortfolio: React.FC = () => {
         <section id="about" className="page-section content-section">
           <SectionHeading first="About" accent="Me" />
           <div className="surface-card about-card">
-            <p>I&apos;m a B.Tech Computer Science student at Vignan&apos;s Institute of Information Technology, expected to graduate in 2028. I build practical AI and full-stack projects, from document-grounded retrieval and AI-assisted workflows to secure web applications and computer-vision prototypes.</p>
-            <p>My project work includes AURA visitor management, NEXUS customer support, hybrid RAG, InterviewIQ, GrowthCortex, a multimodal voice assistant, local Ollama tooling, and face-recognition and expression-analysis applications. Each showcased project links to its source and technical documentation where available.</p>
-            <p>I&apos;m seeking AI and software internships and continue to strengthen my engineering skills through project implementation, debugging, and iteration.</p>
+            <p>I&apos;m a B.Tech Computer Science student at Vignan&apos;s Institute of Information Technology, expected to graduate in 2028. I&apos;m interested in building practical AI and full-stack applications, and I learn by designing, implementing, debugging, and improving complete project workflows.</p>
+            <p>My projects include AURA visitor management, NEXUS customer support, a hybrid-retrieval RAG system, and InterviewIQ. I&apos;ve also built local Ollama tooling, a multimodal voice assistant, and computer-vision applications. Each featured project links to its source and technical documentation where available.</p>
+            <p>Through AI and web development internships, I&apos;ve practiced computer-vision workflows and responsive frontend implementation. My experience and project details are listed below with the related technologies and source links.</p>
+            <p>I&apos;m seeking AI and software engineering internship opportunities where I can contribute to real product work, learn from a team, and keep strengthening my engineering fundamentals.</p>
             <div className="tag-row"><span>B.Tech CSE · Expected 2028</span><span>Generative AI</span><span>RAG</span><span>Full-Stack Development</span><span>Computer Vision</span></div>
           </div>
         </section>
@@ -190,7 +192,7 @@ export const ReferencePortfolio: React.FC = () => {
 
       <footer className="site-footer surface-card">
         <p>© {new Date().getFullYear()} Saragadam Kalyan · Built with React and TypeScript</p>
-        <div><a href={publicAsset('/Saragadam_Kalyan_AI_Engineer_Resume.pdf')} target="_blank" rel="noreferrer">Résumé</a><a href={publicAsset('/docs/site/index.html')}>Project Docs</a><a href="#home">Back to top</a></div>
+        <div><a href={publicAsset('/resume.html')}>Résumé</a><a href={publicAsset('/docs/site/index.html')}>Project Docs</a><a href="#home">Back to top</a></div>
       </footer>
     </div>
   );
