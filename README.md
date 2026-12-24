@@ -19,6 +19,12 @@ Personal portfolio and résumé for my B.Tech Computer Science journey. I build 
   <a href="https://www.linkedin.com/in/kalyan870/">LinkedIn</a>
 </p>
 
+## Live preview
+
+![Live screenshot of Saragadam Kalyan · AI & Full-Stack Developer](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://skalyan-portfolio.vercel.app/)
+
 ## About
 
 I’m a B.Tech CSE student at Vignan’s Institute of Information Technology, expected to graduate in 2028. This portfolio presents my background, experience, technical skills, selected project work, certificates, and résumé. Project cards link to their source repositories and technical documentation where available.
