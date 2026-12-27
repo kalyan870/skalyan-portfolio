@@ -1,5 +1,13 @@
 # Saragadam Kalyan · AI & Full-Stack Developer
 
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://skalyan-portfolio.vercel.app/)
+
+🌐 **Live App:** [https://skalyan-portfolio.vercel.app/](https://skalyan-portfolio.vercel.app/)
+
+<!-- live-demo:end -->
+
+
 Personal portfolio and résumé for my B.Tech Computer Science journey. I build practical AI and full-stack projects while developing my skills in LLM applications, retrieval-augmented generation, agent workflows, computer vision, and web development.
 
 [![Build and repository audit](https://github.com/kalyan870/skalyan-portfolio/actions/workflows/build-portfolio.yml/badge.svg)](https://github.com/kalyan870/skalyan-portfolio/actions/workflows/build-portfolio.yml)
